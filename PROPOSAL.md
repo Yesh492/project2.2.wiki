@@ -36,10 +36,18 @@ User History Dashboard — Users can revisit analyzed photos, view saved meditat
 User Interaction & Data Storage
 Users log in via Pinterest or Google Photos, import photos, and initiate AI analysis. Results are displayed and securely stored in Google Firestore, allowing users to return and refine their meditation recommendations or export their personal meditation logs.
 
-# Flowchart:
+# System Architecture:
 
 ![image](https://github.com/user-attachments/assets/a86bed54-0ef7-4c23-8305-1fece4fc5e6d)
 
+
+*Frontend:*  
+The frontend component is built using HTML, CSS, JavaScript, and React.js, forming an interactive Single-Page Application (SPA). It focuses on delivering a responsive and engaging user interface, managing client-side interactions, and communicating securely with the backend via HTTPS requests using AJAX or Axios.
+
+*Backend:*  
+The backend component is developed using Node.js and Express.js, providing a robust RESTful API layer. It includes defined routes and controllers that handle incoming requests from the frontend, alongside middleware functions for authentication, error handling, logging, and request validation. The backend communicates directly with Google Firestore for data management, handling real-time data storage and retrieval through its document-based NoSQL database structure. Additionally, the backend integrates advanced services through Google APIs, including the Gemini API for generative AI tasks, Google Vision API for image processing and analysis, and Google Cloud Speech-to-Text API for audio transcription, extending the application's functional capabilities.
+
+Both frontend and backend are deployed using Google Cloud App Engine, providing scalability, reliability, and seamless cloud management.
 
 # Mockups:
 ***
