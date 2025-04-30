@@ -11,7 +11,6 @@
         	Jashwanth Reddy
 		Achyuth Reddy
 
-⸻
 ***
 
 
@@ -20,13 +19,13 @@ Energiaa:
 Energiaa is an innovative meditation platform that creates personalized meditation experiences using the power of Google Vision API, Google Gemini API, Google Cloud Firestore, and AI personalization models.
 By analyzing uploaded or selected images for emotions, scenes, and dominant colors, Energiaa tailors a meditation guide uniquely suited to the user’s mental and emotional state.
 
-⸻
+
 ***
 
 
 ### 🔥 Key Features
 
-⸻
+
 ***
 
 
