@@ -1,9 +1,9 @@
-Energiaa
+# Energiaa
 
 ***
 
 
-Group Members
+### Group Members
 ***
 
 		Yeshvanth Kumar Domala
@@ -24,7 +24,7 @@ By analyzing uploaded or selected images for emotions, scenes, and dominant colo
 ***
 
 
-🔥 Key Features
+### 🔥 Key Features
 
 ⸻
 ***
@@ -79,7 +79,7 @@ By analyzing uploaded or selected images for emotions, scenes, and dominant colo
 
 
 
-Tech Stack
+### Tech Stack
 ***
 
 Frontend: HTML, CSS, Javascript, React.js
@@ -91,7 +91,7 @@ Deployment: Google Cloud App Engine.
 ***
 
 
-Home page
+### Home page
 
 ***
 Beautiful landing page with background meditative images and simple call-to-action
@@ -101,7 +101,7 @@ Beautiful landing page with background meditative images and simple call-to-acti
 
 ***
 
-Signin Page
+### Signin Page
 
 ***
 Google Authentication page (anonymous login supported)
@@ -109,7 +109,7 @@ Google Authentication page (anonymous login supported)
 
 ***
 
-About Page
+### About Page
 
 ***
 
@@ -118,14 +118,14 @@ About Page
 
 
 ***
-Dashboard
+### Dashboard
 
 ***
 ![image](https://github.com/user-attachments/assets/1a93c00b-8aa4-42fa-8d46-9c30e17b6a3e)
 
 
 ***
-Meditation Analysis
+### Meditation Analysis
 
 ***
 ![image](https://github.com/user-attachments/assets/f2977c76-e212-4676-b938-dc39da8a891b)
