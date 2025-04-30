@@ -6,6 +6,13 @@
 
 <img width="1470" alt="Screenshot 2025-04-30 at 4 33 20 AM" src="https://github.com/user-attachments/assets/c1662172-876f-459f-93b4-dc0549f47d21" />
 
+### GOOGLE PHOTOS
+***
+
+
+![image](https://github.com/user-attachments/assets/d3f6843c-3cb5-49e0-8a3b-e67186390541)
+
+
 ### MEDITATION ANALYSIS
 ***
 
@@ -38,6 +45,13 @@
 
 
 ![image](https://github.com/user-attachments/assets/462ec113-e79f-4abc-8c7a-435d3aff8e67)
+
+### GOOGLE PHOTOS
+***
+
+
+![image](https://github.com/user-attachments/assets/41c2f395-649e-49cf-8d2b-1c4d3ab6cbfb)
+
 
 ### MEDITATION ANALYSIS
 ***
