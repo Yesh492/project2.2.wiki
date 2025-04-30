@@ -1,1 +1,1 @@
-https://energia-efaa2.web.app
+https://energiaa-frontend-epvyx237va-uc.a.run.app/
