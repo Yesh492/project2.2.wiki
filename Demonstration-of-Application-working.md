@@ -35,6 +35,14 @@
 
 ![image](https://github.com/user-attachments/assets/cbf804c0-c394-4e9e-b3e1-cd5a7073f488)
 
+
+### LOGGING
+***
+
+
+![image](https://github.com/user-attachments/assets/9ac5a41f-b939-49a7-88a5-0dede803fb38)
+
+
 ***
 ## USER2
 ***
@@ -74,5 +82,10 @@
 ### FIRESTORE DATABASE
 ***
 
-
 ![image](https://github.com/user-attachments/assets/874b54ad-6f38-4150-81bb-0de78dad6d61)
+
+### LOGGING
+***
+
+
+![image](https://github.com/user-attachments/assets/36311e15-e573-441d-bf04-9b0446fda2e0)
