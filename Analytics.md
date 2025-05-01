@@ -62,7 +62,21 @@ Does not show page load times or bounce rates.</li>
 <li>Cannot determine session flow or drop-off points.</li>
 
 <li>Only displays the last 30 minutes of activity.</li></ul>
+
 ![image](https://github.com/user-attachments/assets/4b546742-7658-4391-8e8d-988da6c5aad8)
-# section -2
+
+# section -2 Google Cloud Logging
+While not directly shown in these screenshots, backend logs complement Google Analytics by recording structured event data, including timestamps, result types, and user actions. Google Cloud Logging can be used alongside GA4 to capture deeper system-level events, such as API calls, errors, or system performance, which are not visible from frontend analytics alone.
+
+<h3>Example Backend Log:</h3>
+<ul><li>
+Event → Meditation Created</li>
+
+<li>Timestamp → Recorded on server</li>
+
+<li>Metadata → Includes user ID, image ID, API status</li></ul>
+These backend logs enable correlation with frontend analytics and help troubleshoot or optimize performance behind the scenes.
+
+
 ![image](https://github.com/user-attachments/assets/5519b14c-63ea-4512-90f1-78cb47befc80)
 ![image](https://github.com/user-attachments/assets/befc3553-6804-454f-94bf-7e5e78d7e738)
