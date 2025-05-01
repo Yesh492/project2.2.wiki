@@ -78,15 +78,21 @@ By analyzing uploaded or selected images for emotions, scenes, and dominant colo
 
 
 
-### Tech Stack
+### 🧱 Tech Stack
 ***
 
-Frontend: HTML, CSS, Javascript, React.js
-Backend: Node.js, Express
-Database: Google Firestore
-API's: Google Gemini API, Google Vision API, Google Cloud Speech-to-Text API
-Deployment: Google Cloud App Engine.
 
+| Layer              | Technology                                                                 |
+|--------------------|----------------------------------------------------------------------------|
+| Frontend           | React.js, JavaScript, HTML5, CSS3                                           |
+| Backend            | Node.js, Express.js                                                         |
+| Authentication     | Google Identity Services (OAuth 2.0)                                        |
+| AI/ML APIs         | Google Cloud Vision API, Google Gemini API, OpenAI GPT                      |
+| Database           | Google Cloud Firestore                                                     |
+| Speech Recognition | Google Cloud Speech-to-Text API                                            |
+| Deployment         | Google App Engine (Frontend), Google Cloud Run (Backend via Docker)        |
+| DevOps             | Docker, Bash Shell Scripts, Google Cloud CLI (gcloud)                      |
+| Analytics          | Google Analytics 4 (GA4), Manual Event Logging via GA API                  |
 ***
 
 
