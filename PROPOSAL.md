@@ -38,7 +38,8 @@ Users log in via Pinterest or Google Photos, import photos, and initiate AI anal
 
 # System Architecture:
 
-![image](https://github.com/user-attachments/assets/a86bed54-0ef7-4c23-8305-1fece4fc5e6d)
+![image](https://github.com/user-attachments/assets/e0cded17-4eed-44d0-b0c6-334d72fa6c4b)
+
 
 
 *Frontend:*  
