@@ -79,4 +79,18 @@ These backend logs enable correlation with frontend analytics and help troublesh
 
 
 ![image](https://github.com/user-attachments/assets/5519b14c-63ea-4512-90f1-78cb47befc80)
+
+# Section 3: Conclusions 
+<ul>
+<li>The Energia Web App currently shows one active user engaging live.</li>
+ <li>Recent activity is concentrated within the last 5 minutes, proving real-time use.</li>
+ <li>The /meditate page is the most visited, highlighting its importance to users.</li>
+ <li>Successful event tracking captures page views, logins, and meditation actions.</li>
+ <li>The data reflects a smooth user flow: home → sign-in → meditation.</li>
+ <li>We can clearly see the technical setup is working as intended.</li>
+ <li>Although traffic is low, the captured events confirm feature engagement.</li>
+ <li>There is no segmented audience data yet, as only one user is active.</li>
+ <li>The system logs meaningful backend and frontend interactions effectively.</li>
+ <li>Overall, the platform is operational and showing healthy early-stage activity.</li></ul>
+
 ![image](https://github.com/user-attachments/assets/befc3553-6804-454f-94bf-7e5e78d7e738)
